@@ -1,7 +1,5 @@
 package dev.java10x.CadastroDeNinjas;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 
 // Entity transforma uma classe em uma entidade para BD
 // JPA = Java Persistence API

@@ -1,5 +1,7 @@
 package dev.java10x.CadastroDeNinjas;
-import jakarta.persistence.*;
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 // Entity transforma uma classe em uma entidade para BD
 // JPA = Java Persistence API
@@ -13,6 +15,7 @@ public class NinjaModel {
     private String nome;
     private String email;
     private int idade;
+    private List<MissoesModel> missoes;
 
     public NinjaModel() {
     }

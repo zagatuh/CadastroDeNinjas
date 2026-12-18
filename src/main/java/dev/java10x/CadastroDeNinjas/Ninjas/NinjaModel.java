@@ -1,4 +1,4 @@
-package dev.java10x.CadastroDeNinjas;
+package dev.java10x.CadastroDeNinjas.Ninjas;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
@@ -15,7 +15,11 @@ public class NinjaModel {
     private String nome;
     private String email;
     private int idade;
-    private List<MissoesModel> missoes;
+
+    // @ManyToOne um ninja, pode possuir apenas uma única missao por vez
+    @ManyToOne
+    @JoinColumn(name = "id_missoes") // Foreign Key - Chave estrangeira
+    private MissoesModel missoes;
 
     public NinjaModel() {
     }
